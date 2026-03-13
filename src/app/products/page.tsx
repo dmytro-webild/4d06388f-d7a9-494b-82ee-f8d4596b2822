@@ -89,7 +89,7 @@ export default function ProductsPage() {
               price: "৳499",
               rating: 4.8,
               reviewCount: "1,240",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=nsv5rl",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=nsv5rl&_wi=2",
               imageAlt: "programming book cover design",
             },
             {
@@ -99,7 +99,7 @@ export default function ProductsPage() {
               price: "৳599",
               rating: 4.9,
               reviewCount: "892",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6l8cwe",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6l8cwe&_wi=2",
               imageAlt: "cybersecurity guide book cover",
             },
             {
@@ -109,7 +109,7 @@ export default function ProductsPage() {
               price: "৳799",
               rating: 4.7,
               reviewCount: "654",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos&_wi=2",
               imageAlt: "study notes organized design",
             },
             {
@@ -119,7 +119,7 @@ export default function ProductsPage() {
               price: "৳449",
               rating: 5,
               reviewCount: "1,567",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=umtrz5",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=umtrz5&_wi=2",
               imageAlt: "Islamic book gold design elegant",
             },
             {
@@ -129,7 +129,7 @@ export default function ProductsPage() {
               price: "৳699",
               rating: 4.6,
               reviewCount: "2,103",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd&_wi=2",
               imageAlt: "self development personal growth book",
             },
             {
@@ -139,7 +139,7 @@ export default function ProductsPage() {
               price: "৳899",
               rating: 4.8,
               reviewCount: "1,456",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=47g1c2",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=47g1c2&_wi=2",
               imageAlt: "advanced Python programming guide",
             },
             {
@@ -159,7 +159,7 @@ export default function ProductsPage() {
               price: "৳899",
               rating: 4.8,
               reviewCount: "987",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos&_wi=3",
               imageAlt: "study notes organized design",
             },
             {
@@ -169,7 +169,7 @@ export default function ProductsPage() {
               price: "৳649",
               rating: 4.7,
               reviewCount: "1,834",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd&_wi=3",
               imageAlt: "self development personal growth book",
             },
           ]}
