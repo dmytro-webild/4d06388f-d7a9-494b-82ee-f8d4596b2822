@@ -147,7 +147,7 @@ export default function HomePage() {
               rating: 4.8,
               reviewCount: "1,240",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=nsv5rl",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=nsv5rl&_wi=1",
               imageAlt: "Advanced Python Guide Cover",
             },
             {
@@ -158,7 +158,7 @@ export default function HomePage() {
               rating: 4.9,
               reviewCount: "892",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6l8cwe",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6l8cwe&_wi=1",
               imageAlt: "Cybersecurity Fundamentals Cover",
             },
             {
@@ -169,7 +169,7 @@ export default function HomePage() {
               rating: 4.7,
               reviewCount: "654",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=994dos&_wi=1",
               imageAlt: "Study Notes Bundle",
             },
             {
@@ -180,7 +180,7 @@ export default function HomePage() {
               rating: 5,
               reviewCount: "1,567",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=umtrz5",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=umtrz5&_wi=1",
               imageAlt: "Islamic Knowledge Collection",
             },
             {
@@ -191,7 +191,7 @@ export default function HomePage() {
               rating: 4.6,
               reviewCount: "2,103",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2z7jmd&_wi=1",
               imageAlt: "Personal Growth Mastery",
             },
             {
@@ -202,7 +202,7 @@ export default function HomePage() {
               rating: 4.8,
               reviewCount: "1,456",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=47g1c2",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=47g1c2&_wi=1",
               imageAlt: "Full Stack Web Development",
             },
           ]}
